@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sahaf Mohammed | Developer Portfolio</title>
-  <meta name="description" content="Portfolio of Sahaf Mohammed, Information Technology graduate and developer specializing in web, iOS, and cloud technologies.">
+  <meta name="description" content="Portfolio of Sahaf Mohammed, B.Tech Information Technology graduate working in Cloud and DevOps, full-stack web, iOS and computer vision.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,7 +43,7 @@
     nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; }
     .logo { font-size: 21px; font-weight: 800; }
     .logo span { color: var(--accent); }
-    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links { display: flex; gap: 24px; list-style: none; }
     .nav-links a { position: relative; font-size: 14px; font-weight: 500; color: var(--muted); transition: color .25s; }
     .nav-links a::after { content: ""; position: absolute; left: 0; bottom: -4px; width: 100%; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .35s var(--ease); }
     .nav-links a:hover, .nav-links a.active { color: var(--text); }
@@ -166,6 +166,9 @@
     .timeline-item::before { content: ""; position: absolute; left: -34px; top: 30px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
     .timeline-item h3 { font-size: 18px; }
     .timeline-item p { color: var(--muted); font-size: 14px; }
+    .timeline-item ul { margin-top: 12px; padding-left: 18px; color: var(--muted); font-size: 14px; }
+    .timeline-item li { margin-bottom: 6px; }
+    .timeline-item li::marker { color: var(--accent); }
 
     .contact-box { text-align: center; padding: 64px 28px; border-radius: 24px; border: 1px solid var(--border); background: radial-gradient(ellipse at top, rgba(94,184,255,.14), transparent 65%), var(--card); }
     .contact-box > p { color: var(--muted); max-width: 540px; margin: 12px auto 0; }
@@ -183,11 +186,15 @@
     .grid .reveal:nth-child(3n+2), .timeline .reveal:nth-child(2) { transition-delay: .1s; }
     .grid .reveal:nth-child(3n), .timeline .reveal:nth-child(3) { transition-delay: .2s; }
 
-    @media (max-width: 940px) {
+    /* 8 nav links need the menu button sooner */
+    @media (max-width: 1040px) {
       .menu-btn { display: block; }
       .nav-links { position: absolute; top: 76px; left: 0; right: 0; display: none; flex-direction: column; gap: 18px; padding: 24px 5%; background: var(--bg); border-bottom: 1px solid var(--border); }
       .nav-links.active { display: flex; }
       .nav-links a { align-self: flex-start; }
+    }
+
+    @media (max-width: 940px) {
       .hero-layout, .about-layout { grid-template-columns: 1fr; }
       .hero-layout { gap: 64px; }
       .portrait { justify-self: center; max-width: 400px; width: calc(100% - 24px); }
@@ -222,6 +229,7 @@
         <li><a href="#home" class="active">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#certifications">Certifications</a></li>
@@ -239,14 +247,14 @@
       <div class="intro">
         <div class="status"><i></i>Available for opportunities</div>
         <h1>Hi, I’m <span class="name">Sahaf Mohammed</span></h1>
-        <div class="hero-role">IT Developer | <span class="typing" id="typing"></span></div>
-        <p>I build responsive web applications, native iOS apps, and technology-driven solutions. I enjoy solving real problems, learning modern technologies, and turning ideas into useful products.</p>
+        <div class="hero-role">IT Graduate | <span class="typing" id="typing"></span></div>
+        <p>I work across Cloud and DevOps infrastructure, full-stack web development, native iOS apps and computer vision, including deploying and maintaining Linux web servers on AWS EC2 with Nginx.</p>
         <div class="buttons">
           <a href="#projects" class="btn btn-primary">Explore My Work <span class="arrow">→</span></a>
           <a href="#contact" class="btn btn-outline">Contact Me</a>
         </div>
         <div class="hero-stats">
-          <div class="stat"><strong data-count="3" data-suffix="+">3+</strong><span>Projects Built</span></div>
+          <div class="stat"><strong data-count="3">3</strong><span>Key Projects</span></div>
           <div class="stat"><strong data-count="6" data-suffix="+">6+</strong><span>Technologies</span></div>
           <div class="stat"><strong data-count="6">6</strong><span>Certifications</span></div>
         </div>
@@ -259,11 +267,11 @@
             <img src="profile.jpg" alt="Professional portrait of Sahaf Mohammed" width="430" height="538" onerror="this.remove()">
             <div class="caption">
               <strong>Sahaf Mohammed</strong>
-              <span>B.Tech Information Technology</span>
+              <span>AWS &amp; DevOps Intern • B.Tech IT</span>
             </div>
           </div>
           <div class="chip one">Web &amp; iOS</div>
-          <div class="chip two">Cloud &amp; APIs</div>
+          <div class="chip two">Cloud &amp; DevOps</div>
         </div>
       </div>
 
@@ -272,7 +280,7 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track" id="marquee">
-      <span>JavaScript</span><span>Swift</span><span>Python</span><span>Firebase</span><span>Azure</span><span>REST APIs</span><span>Git</span><span>Xcode</span><span>OpenCV</span><span>Google Maps API</span>
+      <span>AWS EC2</span><span>Linux</span><span>Nginx</span><span>Azure</span><span>Python</span><span>JavaScript</span><span>Swift</span><span>SwiftUI</span><span>Firebase</span><span>REST APIs</span><span>Git</span>
     </div>
   </div>
 
@@ -284,13 +292,13 @@
       </div>
       <div class="about-layout">
         <div class="about-text reveal">
-          <p>I’m Sahaf Mohammed, an Information Technology graduate from Mahatma Gandhi Mission University, Aurangabad. I have foundational experience in full-stack development, mobile application development, and cloud technologies.</p>
-          <p>I have worked on projects involving JavaScript, Firebase, Google Maps API, Swift, Python, OpenCV, and REST APIs. I am passionate about building user-focused applications and continuously improving my technical skills.</p>
+          <p>I’m Sahaf Mohammed, a B.Tech Information Technology graduate from Mahatma Gandhi Mission University (MGM), Aurangabad, with practical experience in Cloud and DevOps infrastructure, full-stack web development, native iOS applications and computer vision.</p>
+          <p>I’m skilled in deploying, configuring and maintaining Linux web servers on AWS EC2 with Nginx. I’m seeking an entry-level Software Developer or Cloud/DevOps Engineer role to build reliable, scalable software solutions.</p>
         </div>
         <div>
-          <div class="highlight reveal"><strong>Web Development</strong><span>Responsive, user-friendly interfaces using HTML, CSS, and JavaScript.</span></div>
-          <div class="highlight reveal"><strong>iOS Development</strong><span>Native mobile applications built with Swift, Xcode, and REST APIs.</span></div>
-          <div class="highlight reveal"><strong>Cloud &amp; APIs</strong><span>Firebase, Azure, AWS fundamentals, and API integration.</span></div>
+          <div class="highlight reveal"><strong>Cloud &amp; DevOps</strong><span>AWS EC2, Microsoft Azure, Ubuntu Linux and Nginx.</span></div>
+          <div class="highlight reveal"><strong>Web Development</strong><span>Full-stack, responsive web apps with JavaScript, Firebase and REST APIs.</span></div>
+          <div class="highlight reveal"><strong>iOS Development</strong><span>Native apps built with Swift, SwiftUI, UIKit and Xcode.</span></div>
         </div>
       </div>
     </div>
@@ -301,95 +309,123 @@
       <div class="section-head reveal">
         <div class="eyebrow">My technical expertise</div>
         <h2 class="section-title">Technical Skills</h2>
-        <p class="section-desc">Technologies and tools I use to build applications.</p>
+        <p class="section-desc">Technologies and tools I use to build and deploy applications.</p>
       </div>
       <div class="grid">
         <div class="card reveal">
-          <h3>Programming Languages</h3>
-          <div class="skills"><span class="skill">C</span><span class="skill">Swift</span><span class="skill">JavaScript</span><span class="skill">Python</span><span class="skill">HTML5</span><span class="skill">CSS3</span></div>
+          <h3>Programming &amp; Web</h3>
+          <div class="skills"><span class="skill">Python</span><span class="skill">JavaScript</span><span class="skill">Swift</span><span class="skill">C</span><span class="skill">HTML5</span><span class="skill">CSS3</span><span class="skill">Responsive Web Design</span></div>
         </div>
         <div class="card reveal">
-          <h3>Development &amp; Cloud</h3>
-          <div class="skills"><span class="skill">Firebase</span><span class="skill">REST APIs</span><span class="skill">Azure</span><span class="skill">iOS Development</span><span class="skill">Responsive Design</span><span class="skill">API Integration</span></div>
+          <h3>Mobile Development</h3>
+          <div class="skills"><span class="skill">iOS</span><span class="skill">SwiftUI</span><span class="skill">UIKit</span><span class="skill">Xcode</span></div>
         </div>
         <div class="card reveal">
-          <h3>Tools</h3>
-          <div class="skills"><span class="skill">VS Code</span><span class="skill">Xcode</span><span class="skill">Git</span><span class="skill">Google Maps API</span><span class="skill">Postman</span><span class="skill">OpenCV</span><span class="skill">Tesseract OCR</span></div>
+          <h3>Cloud &amp; DevOps</h3>
+          <div class="skills"><span class="skill">AWS (EC2)</span><span class="skill">Microsoft Azure</span><span class="skill">Linux (Ubuntu)</span><span class="skill">Nginx</span></div>
+        </div>
+        <div class="card reveal">
+          <h3>Backend &amp; Databases</h3>
+          <div class="skills"><span class="skill">Firebase</span><span class="skill">REST APIs</span><span class="skill">Google Maps API</span></div>
+        </div>
+        <div class="card reveal">
+          <h3>Developer Tools</h3>
+          <div class="skills"><span class="skill">Git</span><span class="skill">Postman</span><span class="skill">VS Code</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="projects">
+  <section id="experience">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Where I’ve worked</div>
+        <h2 class="section-title">Experience</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <h3>AWS &amp; DevOps Intern</h3>
+          <p>InfozIT Solution • 2026 – Present</p>
+          <ul>
+            <li>Deployed, configured, and hosted web applications on AWS EC2 instances running Ubuntu Linux and Nginx web servers.</li>
+            <li>Administered Linux server environments, managing system configurations, file permissions, and network routing to maintain service availability.</li>
+            <li>Diagnosed and resolved deployment, server configuration, and runtime issues across DevOps workflows.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="alt">
     <div class="container">
       <div class="section-head reveal">
         <div class="eyebrow">What I’ve built</div>
         <h2 class="section-title">My Projects</h2>
-        <p class="section-desc">A selection of academic and development projects.</p>
+        <p class="section-desc">Web, iOS and computer vision projects.</p>
       </div>
       <div class="grid">
         <article class="card reveal">
           <div class="number">01</div>
-          <h3>MapmyBuddy</h3>
-          <p class="subtitle">Real-Time Travel Companion Finder</p>
-          <p>Developed a GPS-enabled web application for location sharing, friend tracking, and live route mapping. Integrated Firebase for authentication and real-time data synchronization.</p>
-          <div class="tags"><span>JavaScript</span><span>Firebase</span><span>Google Maps API</span></div>
+          <h3>MapMyBuddy</h3>
+          <p class="subtitle">Travel Companion Finder</p>
+          <p>Engineered a real-time web app for travelers to discover nearby companions, share live GPS locations and track friends. Integrated Google Maps API for interactive route mapping, and Firebase for secure authentication, cloud storage and real-time database sync.</p>
+          <div class="tags"><span>JavaScript</span><span>Google Maps API</span><span>Firebase</span></div>
         </article>
         <article class="card reveal">
           <div class="number">02</div>
-          <h3>News Application for iOS</h3>
+          <h3>iOS News Application</h3>
           <p class="subtitle">Native iOS news reader</p>
-          <p>Built a native iOS application that delivers real-time news through public APIs, with personalized category filtering and offline support.</p>
-          <div class="tags"><span>Swift</span><span>Xcode</span><span>REST APIs</span><span>UIKit / SwiftUI</span></div>
+          <p>Developed a native iOS app that fetches and parses live news from public REST APIs with dynamic category filtering. Implemented local data caching for offline reading, with a clean, responsive interface.</p>
+          <div class="tags"><span>Swift</span><span>Xcode</span><span>REST APIs</span></div>
         </article>
         <article class="card reveal">
           <div class="number">03</div>
-          <h3>Text Recognition System</h3>
-          <p class="subtitle">Digital Image Processing</p>
-          <p>Developed an image-processing pipeline for text detection and extraction from complex images using preprocessing and OCR techniques.</p>
+          <h3>Text Recognition System (OCR)</h3>
+          <p class="subtitle">Computer Vision</p>
+          <p>Built an automated image-processing pipeline to detect and extract text from images. Applied noise reduction, thresholding and contrast adjustment to improve recognition accuracy on noisy backgrounds.</p>
           <div class="tags"><span>Python</span><span>OpenCV</span><span>Tesseract OCR</span></div>
         </article>
       </div>
     </div>
   </section>
 
-  <section id="education" class="alt">
+  <section id="education">
     <div class="container">
       <div class="section-head reveal">
         <div class="eyebrow">My academic journey</div>
         <h2 class="section-title">Education</h2>
       </div>
       <div class="timeline">
-        <div class="timeline-item reveal"><h3>B.Tech Information Technology</h3><p>Mahatma Gandhi Mission University, Aurangabad</p><p>May 2026 • CGPA: 6.13/10</p></div>
-        <div class="timeline-item reveal"><h3>Higher Secondary Certificate</h3><p>Maulana Azad College of Arts and Science</p><p>May 2022 • 72%</p></div>
-        <div class="timeline-item reveal"><h3>Secondary School Certificate</h3><p>Boon English High School</p><p>May 2020 • 81%</p></div>
+        <div class="timeline-item reveal"><h3>Bachelor of Technology (B.Tech) in Information Technology</h3><p>Mahatma Gandhi Mission University (MGM), Aurangabad</p><p>May 2026 • CGPA: 6.13/10</p></div>
+        <div class="timeline-item reveal"><h3>Higher Secondary Certificate (HSC – PCMB)</h3><p>Maulana Azad College of Arts and Science</p><p>May 2022 • 72%</p></div>
+        <div class="timeline-item reveal"><h3>Secondary School Certificate (SSC)</h3><p>Boon English High School</p><p>May 2020 • 81%</p></div>
       </div>
     </div>
   </section>
 
-  <section id="certifications">
+  <section id="certifications" class="alt">
     <div class="container">
       <div class="section-head reveal">
         <div class="eyebrow">Learning and development</div>
         <h2 class="section-title">Certifications &amp; Training</h2>
       </div>
       <div class="grid">
+        <div class="card reveal"><h3>AWS Cloud &amp; DevOps</h3><p>May 2026</p></div>
         <div class="card reveal"><h3>Azure Fundamentals: Cloud Computing</h3><p>Infosys Springboard • July 2025</p></div>
         <div class="card reveal"><h3>Virtualization and Cloud Computing</h3><p>Infosys Springboard • July 2025</p></div>
         <div class="card reveal"><h3>Cloud Computing</h3><p>Infosys Springboard • July 2025</p></div>
-        <div class="card reveal"><h3>Data Science Workshop</h3><p>Techfest, IIT Bombay • December 2024</p></div>
-        <div class="card reveal"><h3>Swift Programming &amp; iOS App Development</h3><p>MGM University • January 2024</p></div>
-        <div class="card reveal"><h3>AWS Cloud &amp; DevOps</h3><p>May 2026</p></div>
+        <div class="card reveal"><h3>Data Science Workshop (10-Day STTP)</h3><p>Techfest, IIT Bombay • December 2024</p></div>
+        <div class="card reveal"><h3>Swift Programming and iOS App Development</h3><p>MGM University, Dept. of CSE • January 2024</p></div>
       </div>
     </div>
   </section>
 
-  <section id="contact" class="alt">
+  <section id="contact">
     <div class="container">
       <div class="contact-box reveal">
         <div class="eyebrow">Let’s connect</div>
         <h2 class="section-title">Get In Touch</h2>
-        <p>Interested in discussing technology, projects, or professional opportunities? Feel free to connect.</p>
+        <p>I’m looking for entry-level Software Developer and Cloud/DevOps Engineer roles. Feel free to connect.</p>
         <div class="contact-info">
           <a href="mailto:sahafsaudagar00@gmail.com">sahafsaudagar00@gmail.com</a> &nbsp;|&nbsp; +91 73870 13807
         </div>
@@ -408,7 +444,7 @@
 
 <footer>
   <p>© 2026 Sahaf Mohammed. All Rights Reserved.</p>
-  <p>Designed &amp; Developed with HTML, CSS &amp; JavaScript.</p>
+  <p>Designed &amp; Developed By Sahaf Mohammed.</p>
 </footer>
 
 <script>
@@ -498,7 +534,7 @@
   });
 
   // Typing effect
-  const words = ["Web Developer", "iOS Enthusiast", "Cloud Learner", "Problem Solver"];
+  const words = ["Cloud & DevOps", "Web Developer", "iOS Developer", "Problem Solver"];
   let wordIndex = 0, charIndex = 0, deleting = false;
   function typeEffect() {
     const word = words[wordIndex];
